@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Star Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Musique -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Pluie décorative -->
+    <div class="rain-container"></div>
+
+    <!-- Accueil -->
+    <div id="homeScreen" class="screen">
+
+        <h1>🌸 Jeu moderne 🌸</h1>
+
+        <p class="subtitle">
+            Attrape le bon nombre avant qu'il disparaisse ✨
+        </p>
+
+        <button id="startBtn">
+            🎮 Lancer le jeu
+        </button>
+
+    </div>
+
+    <!-- Jeu -->
+    <div id="gameScreen" class="hidden">
+
+        <div class="top-bar">
+
+            <div class="box">
+                ⏳ Temps
+                <span id="timer">60</span>
+            </div>
+
+            <div class="box">
+                ⭐ Score
+                <span id="score">0</span>
+            </div>
+
+        </div>
+
+        <div class="number-box">
+            <span id="randomNumber">0</span>
+        </div>
+
+        <div class="buttons-container" id="buttonsContainer"></div>
+
+    </div>
+
+    <!-- Fin -->
+    <div id="endScreen" class="hidden">
+
+        <h1>🎀 Fin du jeu 🎀</h1>
+
+        <p class="final-text">
+            Ton score final :
+        </p>
+
+        <h2 id="finalScore"></h2>
+
+        <button onclick="location.reload()">
+            🔄 Rejouer
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

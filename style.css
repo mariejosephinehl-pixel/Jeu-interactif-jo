@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    height: 100vh;
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        to bottom,
+        #ffd6e7,
+        #ffeaf4
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+/* ECRANS */
+
+.screen,
+#gameScreen,
+#endScreen{
+    text-align: center;
+    z-index: 10;
+}
+
+.hidden{
+    display: none;
+}
+
+/* TITRES */
+
+h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+
+    text-shadow: 0 0 10px white;
+}
+
+.subtitle{
+
+    font-size: 20px;
+    margin-bottom: 30px;
+
+    color: #fff;
+}
+
+/* BOUTONS */
+
+button{
+
+    padding: 15px 30px;
+
+    border: none;
+    border-radius: 20px;
+
+    background: white;
+    color: #ff6ea8;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+
+    transform: scale(1.1);
+
+    background: #fff0f6;
+}
+
+/* BARRE HAUT */
+
+.top-bar{
+
+    width: 500px;
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+
+.box{
+
+    width: 180px;
+
+    padding: 15px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.2);
+
+    backdrop-filter: blur(5px);
+
+    font-size: 22px;
+}
+
+/* NOMBRE */
+
+.number-box{
+
+    width: 220px;
+    height: 220px;
+
+    margin: auto;
+    margin-bottom: 40px;
+
+    border-radius: 30px;
+
+    background: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ff6ea8;
+
+    font-size: 110px;
+    font-weight: bold;
+
+    box-shadow: 0 0 30px rgba(255,255,255,0.8);
+}
+
+/* PAVE NUMERIQUE */
+
+.buttons-container{
+
+    width: 500px;
+
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+
+    gap: 15px;
+}
+
+.number-btn{
+
+    padding: 18px;
+
+    border-radius: 20px;
+
+    border: none;
+
+    background: rgb(155, 231, 130);
+
+    color: #eceeec;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.number-btn:hover{
+
+    transform: scale(1.1);
+
+    background: #90eaa3;
+}
+
+/* FIN */
+
+.final-text{
+
+    font-size: 25px;
+
+    margin: 20px 0;
+}
+
+/* PLUIE */
+
+.rain-container{
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    top: 0;
+    left: 0;
+}
+
+.star,
+.flower{
+
+    position: absolute;
+
+    top: -50px;
+
+    animation: fall linear infinite;
+}
+
+.star{
+    color: rgb(19, 18, 18);
+    font-size: 20px;
+}
+
+.flower{
+    color: #7ed799;
+    font-size: 24px;
+}
+
+@keyframes fall{
+
+    from{
+        transform: translateY(-50px);
+    }
+
+    to{
+        transform: translateY(110vh);
+    }
+}
